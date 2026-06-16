@@ -1,0 +1,57 @@
+<html>
+	<head>
+		<style>
+			body{
+				background-color:pink;
+				text-align:center;	
+			}
+			button{
+				width:23%;
+				height:10%;
+				font-size:2em;
+				background-color:yellow;
+				color:red;
+				border: 5px solid red;
+				border-radius:26px;
+			}
+		</style>
+	</head>
+	<body>
+		<img id='imgView' src=' '>
+		<br><br>
+
+		<button onclick='image_1();'> 이미지1 </button>
+		<button onclick='image_2();'> 이미지2 </button>
+		<button onclick='image_3();'> 이미지3 </button>
+		<button onclick='image_4();'> 이미지4 </button>
+					
+
+		<script>
+			const imgtmp = document.getElementById('imgView');
+			function image_1()
+			{
+				imgtmp.src = "https://raw.githubusercontent.com/gjkimkopo-spec/Screen/main/screen/1.png"
+	
+			}
+			function image_2()
+			{
+				imgtmp.src = "https://raw.githubusercontent.com/gjkimkopo-spec/Screen/main/screen/2.png"
+
+			}
+			function image_3()
+			{
+				imgtmp.src = "https://raw.githubusercontent.com/gjkimkopo-spec/Screen/main/screen/3.png"
+
+			}
+			function image_4()
+			{
+				imgtmp.src = "https://raw.githubusercontent.com/gjkimkopo-spec/Screen/main/screen/4.png"
+
+			}
+		</script>
+
+
+	
+		
+	</body>
+</html>
